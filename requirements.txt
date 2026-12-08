@@ -1,0 +1,7 @@
+streamlit==1.68.0
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+dill==0.4.1
+SpeechRecognition==3.18.0
+gTTS==2.5.4
